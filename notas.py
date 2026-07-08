@@ -1,12 +1,15 @@
-alunos = {
-    "Ana": 8.5,
-    "Bruno": 6.0,
-    "Carlos": 9.2,
-    "Daniela": 7.5,
-    "Eduardo": 5.8
-}
+alunos = [
+    {"nome": "Ana", "nota": 8.5},
+    {"nome": "Bruno", "nota": 5.5},
+    {"nome": "Carlos", "nota": 9.0},
+    {"nome": "Diana", "nota": 6.5},
+    {"nome": "Eduardo", "nota": 7.0}
+]
 
-notas = list(alunos.values())
+notas = []
+
+for aluno in alunos:
+    notas.append(aluno["nota"])
 
 media = sum(notas) / len(notas)
 
@@ -14,11 +17,11 @@ maior_nota = max(notas)
 
 aprovados = []
 
-for aluno, nota in alunos.items():
-    if nota >= 7.0:
-        aprovados.append(aluno)
+for aluno in alunos:
+    if aluno["nota"] >= 7.0:
+        aprovados.append(aluno["nome"])
 
-print("=== RELATÓRIO DA TURMA ===")
+print("RELATÓRIO DA TURMA")
 print(f"Média da turma: {media:.2f}")
 print(f"Maior nota: {maior_nota}")
 print("Alunos aprovados:")
