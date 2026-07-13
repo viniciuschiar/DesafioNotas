@@ -4,6 +4,9 @@ alunos = [
     {"nome": "Carlos", "nota": 9.0},
     {"nome": "Diana", "nota": 6.5},
     {"nome": "Eduardo", "nota": 7.0}
+    {"nome": "Fernanda", "nota": 8.0},
+    {"nome": "Gabriel", "nota": 7.5},
+    {"nome": "Helena", "nota": 5.0}
 ]
 
 notas = []
